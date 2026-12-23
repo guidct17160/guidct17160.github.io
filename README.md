@@ -12,5 +12,5 @@ _อธิบายคำนิยามและตัวอย่างกา�
 ลิงก์ส่งงาน: [Overt Security Testing](https://guidct17160.github.io/overt-security-testing)
 
 
-### 4.  Integrity Checking in Linux
+### 3.  Integrity Checking in Linux
 ลิงก์ส่งงาน: [Integrity Linux](https://guidct17160.github.io/Integrity-Checking)
