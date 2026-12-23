@@ -1,2 +1,2 @@
 # Integrity Checking in Linux
-![Integrity Checking](images/Integrity-Checking.png)
+![Integrity Checking](image/Integrity-Checking.png)
